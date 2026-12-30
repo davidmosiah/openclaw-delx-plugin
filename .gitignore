@@ -1,2 +1,3 @@
 openclaw-delx-plugin-*.tgz
 node_modules/
+package-lock.json
